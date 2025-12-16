@@ -1,0 +1,19 @@
+<h2>{{ school }}</h2>
+<table border="1">
+<tr>
+  <th>Pupil</th>
+  <th>Subject</th>
+  <th>Score</th>
+  <th>Remark</th>
+</tr>
+{% for m in marks %}
+<tr>
+  <td>{{ m.pupil }}</td>
+  <td>{{ m.subject }}</td>
+  <td>{{ m.score }}</td>
+  <td>{{ m.subject_remark }}</td>
+</tr>
+{% endfor %}
+</table>
+<p><strong>Average:</strong> {{ average }}</p>
+<p><strong>Overall Performance:</strong> {{ overall }}</p>
